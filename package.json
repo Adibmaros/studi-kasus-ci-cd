@@ -1,0 +1,9 @@
+{
+  "name": "splitbill-mini",
+  "version": "1.0.0",
+  "description": "Kalkulator patungan sederhana untuk studi kasus CI/CD dengan GitHub Actions dan GitHub Pages",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
