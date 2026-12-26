@@ -1,8 +1,10 @@
 # SplitBill Mini — Studi Kasus CI/CD
 
+[![CI/CD Pipeline](https://github.com/Adibmaros/studi-kasus-ci-cd/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/Adibmaros/studi-kasus-ci-cd/actions/workflows/ci-cd.yml)
+
 Aplikasi kalkulator patungan sederhana (*zero-dependency*) menggunakan HTML, CSS, dan Vanilla JavaScript (ES Modules) sebagai studi kasus nyata penerapan **CI/CD (Continuous Integration & Continuous Deployment)** dengan **GitHub Actions** dan **GitHub Pages**.
 
-> **Live Demo:** `[Tambahkan URL GitHub Pages Anda di sini setelah deploy]`
+> **Live Demo:** [https://adibmaros.github.io/studi-kasus-ci-cd/](https://adibmaros.github.io/studi-kasus-ci-cd/)
 
 ---
 
@@ -33,7 +35,7 @@ npm test
 
 ## 4 Skenario Simulasi Studi Kasus
 
-Setelah repository ini di-push ke GitHub dan **GitHub Pages** diatur ke Source: **GitHub Actions**:
+Berikut 4 skenario yang disimulasikan pada repository ini menggunakan **GitHub Actions** dan **GitHub Pages** (Source: **GitHub Actions**):
 
 1. **Deploy Awal (Hijau)**
    Push ke `main` memicu job `test` lalu `deploy` sehingga aplikasi langsung tayang.
